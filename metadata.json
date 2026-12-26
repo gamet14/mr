@@ -1,0 +1,6 @@
+{
+  "name": "MULTI RENT ERP",
+  "description": "Sistema ERP empresarial para gestión integral de alquiler de herramientas, equipos, maquinarias y vehículos en Panamá.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
